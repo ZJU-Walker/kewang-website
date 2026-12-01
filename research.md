@@ -12,6 +12,20 @@ permalink: /research/
 <div class="research-timeline">
 
   <!-- Published -->
+  <a class="r-entry published" href="https://jwbkim.github.io/longcontextvla/" target="_self" rel="noopener noreferrer">
+    <div class="r-body">
+      <div class="r-head">
+        <div class="r-title">LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</div>
+      </div>
+      <div class="r-desc">
+        A VLA policy that keeps hundreds of past images as memory and reasons over them before acting, while still running in real time.
+      </div>
+      <div class="r-tags">
+        Vision-Language-Action · Memory · Reasoning
+      </div>
+    </div>
+  </a>
+
   <a class="r-entry published" href="https://ecomem.github.io/" target="_self" rel="noopener noreferrer">
     <div class="r-body">
       <div class="r-head">
