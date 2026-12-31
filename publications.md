@@ -8,7 +8,7 @@ title: Publications
 ## 2026
 
 <span class="pub-title">LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</span>
-<span class="pub-authors">J. W. Kim, **K. Wang**, A. Sridhar, A. Muppidi, M. Torne, and C. Finn</span>
+<span class="pub-authors">J. W. Kim\*, **K. Wang**\*, A. Sridhar, A. Muppidi, M. Torne, and C. Finn (\* Equal contribution)</span>
 <span class="venue">arXiv, 2026</span>
 
 <span class="pub-title">ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies</span>
