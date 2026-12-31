@@ -7,6 +7,14 @@ title: Publications
 
 ## 2026
 
+<span class="pub-title">LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</span>
+<span class="pub-authors">J. W. Kim, **K. Wang**, A. Sridhar, A. Muppidi, M. Torne, and C. Finn</span>
+<span class="venue">arXiv, 2026</span>
+
+<span class="pub-title">ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies</span>
+<span class="pub-authors">J. Zhong, Y. Lai, **K. Wang**, M. Li, Q. Chen, X. Xiao, E. Y. Don, A. Chowdhury, S.-Y. Lo, K. Psounis, and Z. Mai</span>
+<span class="venue">arXiv, 2026</span>
+
 <span class="pub-title">ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control</span>
 <span class="pub-authors">Y. Liu, **K. Wang**, M. Schwager, Y. Xu, and J. Wu</span>
 <span class="venue">RoboMem @ Conference on Robot Learning (CoRL), 2026</span>
